@@ -111,7 +111,6 @@
             // Close_
             // 
             this.Close_.BackColor = System.Drawing.Color.Transparent;
-            this.Close_.BackgroundImage = global::Super_Admin_Rolly.Properties.Resources.close_48dp_FFFFFF_FILL0_wght400_GRAD0_opsz48;
             this.Close_.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.Close_.FlatAppearance.BorderSize = 0;
             this.Close_.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));

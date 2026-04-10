@@ -109,6 +109,11 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
     <Compile Include="Subject.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -120,14 +125,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-      <DesignTime>True</DesignTime>
-    </Compile>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -162,6 +162,33 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\ADMIN ff.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HOME1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HOME-anne1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HOME-anne2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HOME-anne3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FORM 1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HOME-anne4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\white_tip.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PC_home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\texture.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

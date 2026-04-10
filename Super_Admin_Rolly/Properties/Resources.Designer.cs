@@ -63,26 +63,6 @@ namespace Super_Admin_Rolly.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap _95d995f310b81eaede153fc0f2a4ebeb {
-            get {
-                object obj = ResourceManager.GetObject("95d995f310b81eaede153fc0f2a4ebeb", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap ADMIN_ff {
-            get {
-                object obj = ResourceManager.GetObject("ADMIN ff", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap close_48dp_FFFFFF_FILL0_wght400_GRAD0_opsz48 {
             get {
                 object obj = ResourceManager.GetObject("close_48dp_FFFFFF_FILL0_wght400_GRAD0_opsz48", resourceCulture);
@@ -93,9 +73,9 @@ namespace Super_Admin_Rolly.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap home {
+        internal static System.Drawing.Bitmap HOME_anne {
             get {
-                object obj = ResourceManager.GetObject("home", resourceCulture);
+                object obj = ResourceManager.GetObject("HOME-anne", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -103,9 +83,19 @@ namespace Super_Admin_Rolly.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap home_final {
+        internal static System.Drawing.Bitmap PC_home {
             get {
-                object obj = ResourceManager.GetObject("home final", resourceCulture);
+                object obj = ResourceManager.GetObject("PC_home", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap texture {
+            get {
+                object obj = ResourceManager.GetObject("texture", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -123,9 +113,9 @@ namespace Super_Admin_Rolly.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap whitw_tip {
+        internal static System.Drawing.Bitmap white_tip {
             get {
-                object obj = ResourceManager.GetObject("whitw tip", resourceCulture);
+                object obj = ResourceManager.GetObject("white_tip", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
