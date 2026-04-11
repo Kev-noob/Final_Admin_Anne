@@ -31,7 +31,7 @@ namespace Super_Admin_Rolly
                 this.Hide();
                 Admin.Show();
             }
-            else if (Password_.Text == "rolly" && ID_.Text == "rolly")
+            else if (Password_.Text == "Cute" && ID_.Text == "Anne")
             {
                 Main_Dashboard Admin = new Main_Dashboard();
                 this.Hide();

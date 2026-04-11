@@ -317,6 +317,13 @@ namespace Super_Admin_Rolly
             }
         }
 
-       
+        private void instructor_Click(object sender, EventArgs e)
+        {
+            Instructor_.BringToFront();
+            LoadINS_pending();
+            LoadINS_permanent();
+        }
+
+        
     }
 }

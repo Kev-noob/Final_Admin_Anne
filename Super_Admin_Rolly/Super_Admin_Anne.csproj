@@ -101,6 +101,9 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="INS_Code.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Main_Dashboard.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -189,6 +192,15 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\texture.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\top_bar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LOGIN.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close red.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

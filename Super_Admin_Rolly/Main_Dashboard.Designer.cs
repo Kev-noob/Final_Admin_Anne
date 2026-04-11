@@ -28,18 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            this.home = new System.Windows.Forms.Button();
-            this.dashboard = new System.Windows.Forms.Button();
-            this.enrollment = new System.Windows.Forms.Button();
-            this.instructor = new System.Windows.Forms.Button();
-            this.billing = new System.Windows.Forms.Button();
-            this.admins = new System.Windows.Forms.Button();
-            this.logout = new System.Windows.Forms.Button();
-            this.Buttons = new System.Windows.Forms.Panel();
-            this.Dashboard_ = new System.Windows.Forms.Panel();
-            this.label5 = new System.Windows.Forms.Label();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             this.Enrollment_ = new System.Windows.Forms.Panel();
             this.courses_ = new System.Windows.Forms.Panel();
             this.courses_DataGridView = new System.Windows.Forms.DataGridView();
@@ -69,17 +59,31 @@
             this.subject_switch = new System.Windows.Forms.Button();
             this.course_switch = new System.Windows.Forms.Button();
             this.label4 = new System.Windows.Forms.Label();
-            this.Home_ = new System.Windows.Forms.Panel();
             this.Main_Container = new System.Windows.Forms.Panel();
+            this.Buttons = new System.Windows.Forms.Panel();
+            this.home = new System.Windows.Forms.Button();
+            this.dashboard = new System.Windows.Forms.Button();
+            this.enrollment = new System.Windows.Forms.Button();
+            this.instructor = new System.Windows.Forms.Button();
+            this.billing = new System.Windows.Forms.Button();
+            this.admins = new System.Windows.Forms.Button();
+            this.logout = new System.Windows.Forms.Button();
             this.Contents = new System.Windows.Forms.Panel();
+            this.Instructor_ = new System.Windows.Forms.Panel();
+            this.drop_permanent = new System.Windows.Forms.Button();
+            this.label26 = new System.Windows.Forms.Label();
+            this.approved_INS = new System.Windows.Forms.DataGridView();
+            this.drop_pend = new System.Windows.Forms.Button();
+            this.approve_pend = new System.Windows.Forms.Button();
+            this.pending_INS = new System.Windows.Forms.DataGridView();
+            this.label6 = new System.Windows.Forms.Label();
+            this.Home_ = new System.Windows.Forms.Panel();
             this.Admins_ = new System.Windows.Forms.Panel();
             this.label11 = new System.Windows.Forms.Label();
             this.Billing_ = new System.Windows.Forms.Panel();
             this.label7 = new System.Windows.Forms.Label();
-            this.Instructor_ = new System.Windows.Forms.Panel();
-            this.label6 = new System.Windows.Forms.Label();
-            this.Buttons.SuspendLayout();
-            this.Dashboard_.SuspendLayout();
+            this.Dashboard_ = new System.Windows.Forms.Panel();
+            this.label5 = new System.Windows.Forms.Label();
             this.Enrollment_.SuspendLayout();
             this.courses_.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.courses_DataGridView)).BeginInit();
@@ -87,183 +91,15 @@
             ((System.ComponentModel.ISupportInitialize)(this.subjects_dataGridView)).BeginInit();
             this.side_panel.SuspendLayout();
             this.Main_Container.SuspendLayout();
+            this.Buttons.SuspendLayout();
             this.Contents.SuspendLayout();
+            this.Instructor_.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.approved_INS)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pending_INS)).BeginInit();
             this.Admins_.SuspendLayout();
             this.Billing_.SuspendLayout();
-            this.Instructor_.SuspendLayout();
+            this.Dashboard_.SuspendLayout();
             this.SuspendLayout();
-            // 
-            // home
-            // 
-            this.home.BackColor = System.Drawing.Color.Transparent;
-            this.home.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.home.FlatAppearance.BorderSize = 0;
-            this.home.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.home.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.home.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.home.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.home.ForeColor = System.Drawing.Color.White;
-            this.home.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.home.Location = new System.Drawing.Point(156, 17);
-            this.home.Name = "home";
-            this.home.Size = new System.Drawing.Size(88, 38);
-            this.home.TabIndex = 1;
-            this.home.Text = "Home";
-            this.home.UseVisualStyleBackColor = false;
-            this.home.Click += new System.EventHandler(this.home_Click);
-            // 
-            // dashboard
-            // 
-            this.dashboard.BackColor = System.Drawing.Color.Transparent;
-            this.dashboard.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.dashboard.FlatAppearance.BorderSize = 0;
-            this.dashboard.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.dashboard.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.dashboard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.dashboard.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dashboard.ForeColor = System.Drawing.Color.White;
-            this.dashboard.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.dashboard.Location = new System.Drawing.Point(250, 17);
-            this.dashboard.Name = "dashboard";
-            this.dashboard.Size = new System.Drawing.Size(88, 38);
-            this.dashboard.TabIndex = 2;
-            this.dashboard.Text = "Dashboard";
-            this.dashboard.UseVisualStyleBackColor = false;
-            this.dashboard.Click += new System.EventHandler(this.dashboard_Click);
-            // 
-            // enrollment
-            // 
-            this.enrollment.BackColor = System.Drawing.Color.Transparent;
-            this.enrollment.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.enrollment.FlatAppearance.BorderSize = 0;
-            this.enrollment.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.enrollment.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.enrollment.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.enrollment.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.enrollment.ForeColor = System.Drawing.Color.White;
-            this.enrollment.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.enrollment.Location = new System.Drawing.Point(344, 17);
-            this.enrollment.Name = "enrollment";
-            this.enrollment.Size = new System.Drawing.Size(88, 38);
-            this.enrollment.TabIndex = 3;
-            this.enrollment.Text = "Enrollment";
-            this.enrollment.UseVisualStyleBackColor = false;
-            this.enrollment.Click += new System.EventHandler(this.enrollment_Click);
-            // 
-            // instructor
-            // 
-            this.instructor.BackColor = System.Drawing.Color.Transparent;
-            this.instructor.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.instructor.FlatAppearance.BorderSize = 0;
-            this.instructor.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.instructor.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.instructor.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.instructor.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.instructor.ForeColor = System.Drawing.Color.White;
-            this.instructor.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.instructor.Location = new System.Drawing.Point(438, 17);
-            this.instructor.Name = "instructor";
-            this.instructor.Size = new System.Drawing.Size(88, 38);
-            this.instructor.TabIndex = 4;
-            this.instructor.Text = "Instructor";
-            this.instructor.UseVisualStyleBackColor = false;
-            // 
-            // billing
-            // 
-            this.billing.BackColor = System.Drawing.Color.Transparent;
-            this.billing.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.billing.FlatAppearance.BorderSize = 0;
-            this.billing.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.billing.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.billing.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.billing.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.billing.ForeColor = System.Drawing.Color.White;
-            this.billing.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.billing.Location = new System.Drawing.Point(532, 17);
-            this.billing.Name = "billing";
-            this.billing.Size = new System.Drawing.Size(88, 38);
-            this.billing.TabIndex = 5;
-            this.billing.Text = "Billing";
-            this.billing.UseVisualStyleBackColor = false;
-            this.billing.Click += new System.EventHandler(this.button4_Click);
-            // 
-            // admins
-            // 
-            this.admins.BackColor = System.Drawing.Color.Transparent;
-            this.admins.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.admins.FlatAppearance.BorderSize = 0;
-            this.admins.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.admins.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.admins.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.admins.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.admins.ForeColor = System.Drawing.Color.White;
-            this.admins.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.admins.Location = new System.Drawing.Point(626, 17);
-            this.admins.Name = "admins";
-            this.admins.Size = new System.Drawing.Size(88, 38);
-            this.admins.TabIndex = 6;
-            this.admins.Text = "Admins";
-            this.admins.UseVisualStyleBackColor = false;
-            this.admins.Click += new System.EventHandler(this.button5_Click);
-            // 
-            // logout
-            // 
-            this.logout.BackColor = System.Drawing.Color.Transparent;
-            this.logout.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.logout.FlatAppearance.BorderSize = 0;
-            this.logout.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.logout.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
-            this.logout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.logout.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.logout.ForeColor = System.Drawing.Color.White;
-            this.logout.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.logout.Location = new System.Drawing.Point(803, 17);
-            this.logout.Name = "logout";
-            this.logout.Size = new System.Drawing.Size(88, 38);
-            this.logout.TabIndex = 7;
-            this.logout.Text = "Logout";
-            this.logout.UseVisualStyleBackColor = false;
-            this.logout.Click += new System.EventHandler(this.logout_Click);
-            // 
-            // Buttons
-            // 
-            this.Buttons.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(223)))), ((int)(((byte)(139)))), ((int)(((byte)(150)))));
-            this.Buttons.Controls.Add(this.home);
-            this.Buttons.Controls.Add(this.dashboard);
-            this.Buttons.Controls.Add(this.enrollment);
-            this.Buttons.Controls.Add(this.instructor);
-            this.Buttons.Controls.Add(this.billing);
-            this.Buttons.Controls.Add(this.admins);
-            this.Buttons.Controls.Add(this.logout);
-            this.Buttons.Dock = System.Windows.Forms.DockStyle.Top;
-            this.Buttons.Location = new System.Drawing.Point(0, 0);
-            this.Buttons.Name = "Buttons";
-            this.Buttons.Size = new System.Drawing.Size(900, 70);
-            this.Buttons.TabIndex = 8;
-            // 
-            // Dashboard_
-            // 
-            this.Dashboard_.BackgroundImage = global::Super_Admin_Rolly.Properties.Resources.white_tip;
-            this.Dashboard_.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.Dashboard_.Controls.Add(this.label5);
-            this.Dashboard_.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Dashboard_.Location = new System.Drawing.Point(0, 0);
-            this.Dashboard_.Name = "Dashboard_";
-            this.Dashboard_.Size = new System.Drawing.Size(900, 532);
-            this.Dashboard_.TabIndex = 9;
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.BackColor = System.Drawing.Color.Transparent;
-            this.label5.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.White;
-            this.label5.Location = new System.Drawing.Point(336, 24);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(156, 31);
-            this.label5.TabIndex = 0;
-            this.label5.Text = "Dashboard";
             // 
             // Enrollment_
             // 
@@ -278,7 +114,7 @@
             // 
             // courses_
             // 
-            this.courses_.BackColor = System.Drawing.Color.Black;
+            this.courses_.BackColor = System.Drawing.Color.LightPink;
             this.courses_.Controls.Add(this.courses_DataGridView);
             this.courses_.Controls.Add(this.course_Code);
             this.courses_.Controls.Add(this.course_Name);
@@ -300,14 +136,14 @@
             // 
             this.courses_DataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.courses_DataGridView.BackgroundColor = System.Drawing.Color.White;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.courses_DataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.courses_DataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
             this.courses_DataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.courses_DataGridView.Location = new System.Drawing.Point(13, 228);
             this.courses_DataGridView.Name = "courses_DataGridView";
@@ -347,7 +183,7 @@
             this.label10.AutoSize = true;
             this.label10.BackColor = System.Drawing.Color.Transparent;
             this.label10.Font = new System.Drawing.Font("Noto Sans JP Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.label10.ForeColor = System.Drawing.Color.White;
+            this.label10.ForeColor = System.Drawing.Color.Black;
             this.label10.Location = new System.Drawing.Point(51, 89);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(116, 24);
@@ -359,7 +195,7 @@
             this.label9.AutoSize = true;
             this.label9.BackColor = System.Drawing.Color.Transparent;
             this.label9.Font = new System.Drawing.Font("Noto Sans JP Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.label9.ForeColor = System.Drawing.Color.White;
+            this.label9.ForeColor = System.Drawing.Color.Black;
             this.label9.Location = new System.Drawing.Point(57, 39);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(110, 24);
@@ -371,7 +207,7 @@
             this.label8.AutoSize = true;
             this.label8.BackColor = System.Drawing.Color.Transparent;
             this.label8.Font = new System.Drawing.Font("Noto Sans JP Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.label8.ForeColor = System.Drawing.Color.White;
+            this.label8.ForeColor = System.Drawing.Color.Black;
             this.label8.Location = new System.Drawing.Point(64, 134);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(107, 24);
@@ -385,7 +221,7 @@
             this.addCourse.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.addCourse.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.addCourse.Font = new System.Drawing.Font("Noto Sans JP", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.addCourse.ForeColor = System.Drawing.Color.White;
+            this.addCourse.ForeColor = System.Drawing.Color.Black;
             this.addCourse.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.addCourse.Location = new System.Drawing.Point(289, 192);
             this.addCourse.Name = "addCourse";
@@ -402,7 +238,7 @@
             this.editCourse.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.editCourse.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.editCourse.Font = new System.Drawing.Font("Noto Sans JP", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.editCourse.ForeColor = System.Drawing.Color.White;
+            this.editCourse.ForeColor = System.Drawing.Color.Black;
             this.editCourse.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.editCourse.Location = new System.Drawing.Point(436, 193);
             this.editCourse.Name = "editCourse";
@@ -419,7 +255,7 @@
             this.delateCourse.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.delateCourse.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.delateCourse.Font = new System.Drawing.Font("Noto Sans JP", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.delateCourse.ForeColor = System.Drawing.Color.White;
+            this.delateCourse.ForeColor = System.Drawing.Color.Black;
             this.delateCourse.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.delateCourse.Location = new System.Drawing.Point(573, 193);
             this.delateCourse.Name = "delateCourse";
@@ -436,7 +272,7 @@
             this.clear_inputs.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.clear_inputs.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.clear_inputs.Font = new System.Drawing.Font("Noto Sans JP", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.clear_inputs.ForeColor = System.Drawing.Color.White;
+            this.clear_inputs.ForeColor = System.Drawing.Color.Black;
             this.clear_inputs.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.clear_inputs.Location = new System.Drawing.Point(152, 192);
             this.clear_inputs.Name = "clear_inputs";
@@ -448,7 +284,7 @@
             // 
             // subjects_
             // 
-            this.subjects_.BackColor = System.Drawing.Color.Black;
+            this.subjects_.BackColor = System.Drawing.Color.LightPink;
             this.subjects_.Controls.Add(this.subject_code);
             this.subjects_.Controls.Add(this.subjects_name);
             this.subjects_.Controls.Add(this.subjects_unit);
@@ -498,7 +334,7 @@
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Noto Sans JP Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.label1.ForeColor = System.Drawing.Color.White;
+            this.label1.ForeColor = System.Drawing.Color.Black;
             this.label1.Location = new System.Drawing.Point(51, 90);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(120, 24);
@@ -510,7 +346,7 @@
             this.label2.AutoSize = true;
             this.label2.BackColor = System.Drawing.Color.Transparent;
             this.label2.Font = new System.Drawing.Font("Noto Sans JP Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.label2.ForeColor = System.Drawing.Color.White;
+            this.label2.ForeColor = System.Drawing.Color.Black;
             this.label2.Location = new System.Drawing.Point(57, 40);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(114, 24);
@@ -522,7 +358,7 @@
             this.label3.AutoSize = true;
             this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("Noto Sans JP Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.label3.ForeColor = System.Drawing.Color.White;
+            this.label3.ForeColor = System.Drawing.Color.Black;
             this.label3.Location = new System.Drawing.Point(115, 135);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(56, 24);
@@ -536,7 +372,7 @@
             this.add.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.add.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.add.Font = new System.Drawing.Font("Noto Sans JP Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.add.ForeColor = System.Drawing.Color.White;
+            this.add.ForeColor = System.Drawing.Color.Black;
             this.add.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.add.Location = new System.Drawing.Point(289, 193);
             this.add.Name = "add";
@@ -553,7 +389,7 @@
             this.edit.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.edit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.edit.Font = new System.Drawing.Font("Noto Sans JP Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.edit.ForeColor = System.Drawing.Color.White;
+            this.edit.ForeColor = System.Drawing.Color.Black;
             this.edit.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.edit.Location = new System.Drawing.Point(436, 194);
             this.edit.Name = "edit";
@@ -570,7 +406,7 @@
             this.delate.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.delate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.delate.Font = new System.Drawing.Font("Noto Sans JP Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.delate.ForeColor = System.Drawing.Color.White;
+            this.delate.ForeColor = System.Drawing.Color.Black;
             this.delate.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.delate.Location = new System.Drawing.Point(573, 194);
             this.delate.Name = "delate";
@@ -587,7 +423,7 @@
             this.subject_clear.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.subject_clear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.subject_clear.Font = new System.Drawing.Font("Noto Sans JP Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.subject_clear.ForeColor = System.Drawing.Color.White;
+            this.subject_clear.ForeColor = System.Drawing.Color.Black;
             this.subject_clear.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.subject_clear.Location = new System.Drawing.Point(152, 193);
             this.subject_clear.Name = "subject_clear";
@@ -601,14 +437,14 @@
             // 
             this.subjects_dataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.subjects_dataGridView.BackgroundColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.subjects_dataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle4.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.subjects_dataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
             this.subjects_dataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.subjects_dataGridView.Location = new System.Drawing.Point(13, 229);
             this.subjects_dataGridView.Name = "subjects_dataGridView";
@@ -618,7 +454,7 @@
             // 
             // side_panel
             // 
-            this.side_panel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.side_panel.BackColor = System.Drawing.Color.LightPink;
             this.side_panel.Controls.Add(this.subject_switch);
             this.side_panel.Controls.Add(this.course_switch);
             this.side_panel.Controls.Add(this.label4);
@@ -636,7 +472,7 @@
             this.subject_switch.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Black;
             this.subject_switch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.subject_switch.Font = new System.Drawing.Font("Noto Sans JP", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.subject_switch.ForeColor = System.Drawing.Color.White;
+            this.subject_switch.ForeColor = System.Drawing.Color.Black;
             this.subject_switch.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.subject_switch.Location = new System.Drawing.Point(0, 203);
             this.subject_switch.Name = "subject_switch";
@@ -654,7 +490,7 @@
             this.course_switch.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Black;
             this.course_switch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.course_switch.Font = new System.Drawing.Font("Noto Sans JP", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.course_switch.ForeColor = System.Drawing.Color.White;
+            this.course_switch.ForeColor = System.Drawing.Color.Black;
             this.course_switch.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.course_switch.Location = new System.Drawing.Point(0, 135);
             this.course_switch.Name = "course_switch";
@@ -669,22 +505,12 @@
             this.label4.AutoSize = true;
             this.label4.BackColor = System.Drawing.Color.Transparent;
             this.label4.Font = new System.Drawing.Font("Noto Sans JP Medium", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.White;
+            this.label4.ForeColor = System.Drawing.Color.Black;
             this.label4.Location = new System.Drawing.Point(21, 24);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(120, 39);
             this.label4.TabIndex = 46;
             this.label4.Text = "Options";
-            // 
-            // Home_
-            // 
-            this.Home_.BackgroundImage = global::Super_Admin_Rolly.Properties.Resources.HOME_anne;
-            this.Home_.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.Home_.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Home_.Location = new System.Drawing.Point(0, 0);
-            this.Home_.Name = "Home_";
-            this.Home_.Size = new System.Drawing.Size(900, 532);
-            this.Home_.TabIndex = 11;
             // 
             // Main_Container
             // 
@@ -696,19 +522,294 @@
             this.Main_Container.Size = new System.Drawing.Size(900, 600);
             this.Main_Container.TabIndex = 48;
             // 
+            // Buttons
+            // 
+            this.Buttons.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(223)))), ((int)(((byte)(139)))), ((int)(((byte)(150)))));
+            this.Buttons.BackgroundImage = global::Super_Admin_Rolly.Properties.Resources.top_bar;
+            this.Buttons.Controls.Add(this.home);
+            this.Buttons.Controls.Add(this.dashboard);
+            this.Buttons.Controls.Add(this.enrollment);
+            this.Buttons.Controls.Add(this.instructor);
+            this.Buttons.Controls.Add(this.billing);
+            this.Buttons.Controls.Add(this.admins);
+            this.Buttons.Controls.Add(this.logout);
+            this.Buttons.Dock = System.Windows.Forms.DockStyle.Top;
+            this.Buttons.Location = new System.Drawing.Point(0, 0);
+            this.Buttons.Name = "Buttons";
+            this.Buttons.Size = new System.Drawing.Size(900, 70);
+            this.Buttons.TabIndex = 8;
+            // 
+            // home
+            // 
+            this.home.BackColor = System.Drawing.Color.Transparent;
+            this.home.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.home.FlatAppearance.BorderSize = 0;
+            this.home.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.home.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.home.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.home.Font = new System.Drawing.Font("Arial Narrow", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.home.ForeColor = System.Drawing.Color.Black;
+            this.home.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.home.Location = new System.Drawing.Point(311, 15);
+            this.home.Name = "home";
+            this.home.Size = new System.Drawing.Size(83, 38);
+            this.home.TabIndex = 1;
+            this.home.Text = "Home";
+            this.home.UseVisualStyleBackColor = false;
+            this.home.Click += new System.EventHandler(this.home_Click);
+            // 
+            // dashboard
+            // 
+            this.dashboard.BackColor = System.Drawing.Color.Transparent;
+            this.dashboard.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.dashboard.FlatAppearance.BorderSize = 0;
+            this.dashboard.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.dashboard.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.dashboard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.dashboard.Font = new System.Drawing.Font("Arial Narrow", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dashboard.ForeColor = System.Drawing.Color.Black;
+            this.dashboard.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dashboard.Location = new System.Drawing.Point(386, 15);
+            this.dashboard.Name = "dashboard";
+            this.dashboard.Size = new System.Drawing.Size(94, 38);
+            this.dashboard.TabIndex = 2;
+            this.dashboard.Text = "Dashboard";
+            this.dashboard.UseVisualStyleBackColor = false;
+            this.dashboard.Click += new System.EventHandler(this.dashboard_Click);
+            // 
+            // enrollment
+            // 
+            this.enrollment.BackColor = System.Drawing.Color.Transparent;
+            this.enrollment.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.enrollment.FlatAppearance.BorderSize = 0;
+            this.enrollment.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.enrollment.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.enrollment.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.enrollment.Font = new System.Drawing.Font("Arial Narrow", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.enrollment.ForeColor = System.Drawing.Color.Black;
+            this.enrollment.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.enrollment.Location = new System.Drawing.Point(487, 15);
+            this.enrollment.Name = "enrollment";
+            this.enrollment.Size = new System.Drawing.Size(88, 38);
+            this.enrollment.TabIndex = 3;
+            this.enrollment.Text = "Enrollment";
+            this.enrollment.UseVisualStyleBackColor = false;
+            this.enrollment.Click += new System.EventHandler(this.enrollment_Click);
+            // 
+            // instructor
+            // 
+            this.instructor.BackColor = System.Drawing.Color.Transparent;
+            this.instructor.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.instructor.FlatAppearance.BorderSize = 0;
+            this.instructor.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.instructor.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.instructor.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.instructor.Font = new System.Drawing.Font("Arial Narrow", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.instructor.ForeColor = System.Drawing.Color.Black;
+            this.instructor.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.instructor.Location = new System.Drawing.Point(579, 15);
+            this.instructor.Name = "instructor";
+            this.instructor.Size = new System.Drawing.Size(88, 38);
+            this.instructor.TabIndex = 4;
+            this.instructor.Text = "Instructor";
+            this.instructor.UseVisualStyleBackColor = false;
+            this.instructor.Click += new System.EventHandler(this.instructor_Click);
+            // 
+            // billing
+            // 
+            this.billing.BackColor = System.Drawing.Color.Transparent;
+            this.billing.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.billing.FlatAppearance.BorderSize = 0;
+            this.billing.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.billing.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.billing.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.billing.Font = new System.Drawing.Font("Arial Narrow", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.billing.ForeColor = System.Drawing.Color.Black;
+            this.billing.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.billing.Location = new System.Drawing.Point(657, 15);
+            this.billing.Name = "billing";
+            this.billing.Size = new System.Drawing.Size(88, 38);
+            this.billing.TabIndex = 5;
+            this.billing.Text = "Billing";
+            this.billing.UseVisualStyleBackColor = false;
+            this.billing.Click += new System.EventHandler(this.button4_Click);
+            // 
+            // admins
+            // 
+            this.admins.BackColor = System.Drawing.Color.Transparent;
+            this.admins.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.admins.FlatAppearance.BorderSize = 0;
+            this.admins.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.admins.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.admins.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.admins.Font = new System.Drawing.Font("Arial Narrow", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.admins.ForeColor = System.Drawing.Color.Black;
+            this.admins.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.admins.Location = new System.Drawing.Point(740, 14);
+            this.admins.Name = "admins";
+            this.admins.Size = new System.Drawing.Size(82, 38);
+            this.admins.TabIndex = 6;
+            this.admins.Text = "Admins";
+            this.admins.UseVisualStyleBackColor = false;
+            this.admins.Click += new System.EventHandler(this.button5_Click);
+            // 
+            // logout
+            // 
+            this.logout.BackColor = System.Drawing.Color.Transparent;
+            this.logout.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.logout.FlatAppearance.BorderSize = 0;
+            this.logout.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.logout.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(91)))), ((int)(((byte)(103)))));
+            this.logout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.logout.Font = new System.Drawing.Font("Arial Narrow", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.logout.ForeColor = System.Drawing.Color.Black;
+            this.logout.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.logout.Location = new System.Drawing.Point(809, 15);
+            this.logout.Name = "logout";
+            this.logout.Size = new System.Drawing.Size(88, 38);
+            this.logout.TabIndex = 7;
+            this.logout.Text = "Logout";
+            this.logout.UseVisualStyleBackColor = false;
+            this.logout.Click += new System.EventHandler(this.logout_Click);
+            // 
             // Contents
             // 
-            this.Contents.Controls.Add(this.Home_);
+            this.Contents.Controls.Add(this.Instructor_);
             this.Contents.Controls.Add(this.Enrollment_);
+            this.Contents.Controls.Add(this.Home_);
             this.Contents.Controls.Add(this.Admins_);
             this.Contents.Controls.Add(this.Billing_);
-            this.Contents.Controls.Add(this.Instructor_);
             this.Contents.Controls.Add(this.Dashboard_);
             this.Contents.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.Contents.Location = new System.Drawing.Point(0, 68);
             this.Contents.Name = "Contents";
             this.Contents.Size = new System.Drawing.Size(900, 532);
             this.Contents.TabIndex = 0;
+            // 
+            // Instructor_
+            // 
+            this.Instructor_.BackColor = System.Drawing.Color.LavenderBlush;
+            this.Instructor_.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.Instructor_.Controls.Add(this.drop_permanent);
+            this.Instructor_.Controls.Add(this.label26);
+            this.Instructor_.Controls.Add(this.approved_INS);
+            this.Instructor_.Controls.Add(this.drop_pend);
+            this.Instructor_.Controls.Add(this.approve_pend);
+            this.Instructor_.Controls.Add(this.pending_INS);
+            this.Instructor_.Controls.Add(this.label6);
+            this.Instructor_.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.Instructor_.Location = new System.Drawing.Point(0, 0);
+            this.Instructor_.Name = "Instructor_";
+            this.Instructor_.Size = new System.Drawing.Size(900, 532);
+            this.Instructor_.TabIndex = 12;
+            // 
+            // drop_permanent
+            // 
+            this.drop_permanent.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.drop_permanent.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
+            this.drop_permanent.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
+            this.drop_permanent.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.drop_permanent.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.drop_permanent.ForeColor = System.Drawing.Color.Black;
+            this.drop_permanent.Location = new System.Drawing.Point(674, 483);
+            this.drop_permanent.Name = "drop_permanent";
+            this.drop_permanent.Size = new System.Drawing.Size(77, 28);
+            this.drop_permanent.TabIndex = 24;
+            this.drop_permanent.Text = "Delate";
+            this.drop_permanent.UseVisualStyleBackColor = false;
+            this.drop_permanent.Click += new System.EventHandler(this.drop_permanent_Click);
+            // 
+            // label26
+            // 
+            this.label26.AutoSize = true;
+            this.label26.Font = new System.Drawing.Font("Noto Sans JP Medium", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.label26.ForeColor = System.Drawing.Color.Black;
+            this.label26.Location = new System.Drawing.Point(12, 238);
+            this.label26.Name = "label26";
+            this.label26.Size = new System.Drawing.Size(220, 27);
+            this.label26.TabIndex = 19;
+            this.label26.Text = "Permanent Instructors";
+            // 
+            // approved_INS
+            // 
+            this.approved_INS.AllowUserToAddRows = false;
+            this.approved_INS.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.approved_INS.BackgroundColor = System.Drawing.Color.WhiteSmoke;
+            this.approved_INS.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.approved_INS.Location = new System.Drawing.Point(12, 271);
+            this.approved_INS.Name = "approved_INS";
+            this.approved_INS.ReadOnly = true;
+            this.approved_INS.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.approved_INS.Size = new System.Drawing.Size(656, 240);
+            this.approved_INS.TabIndex = 18;
+            this.approved_INS.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.approved_INS_CellClick);
+            // 
+            // drop_pend
+            // 
+            this.drop_pend.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.drop_pend.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
+            this.drop_pend.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
+            this.drop_pend.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.drop_pend.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.drop_pend.ForeColor = System.Drawing.Color.Black;
+            this.drop_pend.Location = new System.Drawing.Point(674, 192);
+            this.drop_pend.Name = "drop_pend";
+            this.drop_pend.Size = new System.Drawing.Size(77, 28);
+            this.drop_pend.TabIndex = 17;
+            this.drop_pend.Text = "Delate";
+            this.drop_pend.UseVisualStyleBackColor = false;
+            this.drop_pend.Click += new System.EventHandler(this.drop_pend_Click);
+            // 
+            // approve_pend
+            // 
+            this.approve_pend.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.approve_pend.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
+            this.approve_pend.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DarkSeaGreen;
+            this.approve_pend.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.approve_pend.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.approve_pend.ForeColor = System.Drawing.Color.Black;
+            this.approve_pend.Location = new System.Drawing.Point(674, 155);
+            this.approve_pend.Name = "approve_pend";
+            this.approve_pend.Size = new System.Drawing.Size(77, 28);
+            this.approve_pend.TabIndex = 16;
+            this.approve_pend.Text = "Approve";
+            this.approve_pend.UseVisualStyleBackColor = false;
+            this.approve_pend.Click += new System.EventHandler(this.approve_pend_Click);
+            // 
+            // pending_INS
+            // 
+            this.pending_INS.AllowUserToAddRows = false;
+            this.pending_INS.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.pending_INS.BackgroundColor = System.Drawing.Color.WhiteSmoke;
+            this.pending_INS.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.pending_INS.Location = new System.Drawing.Point(12, 53);
+            this.pending_INS.Name = "pending_INS";
+            this.pending_INS.ReadOnly = true;
+            this.pending_INS.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.pending_INS.Size = new System.Drawing.Size(656, 168);
+            this.pending_INS.TabIndex = 15;
+            this.pending_INS.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.pending_INS_CellClick);
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Noto Sans JP Medium", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.label6.ForeColor = System.Drawing.Color.Black;
+            this.label6.Location = new System.Drawing.Point(12, 23);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(192, 27);
+            this.label6.TabIndex = 14;
+            this.label6.Text = "Pending Instructors";
+            // 
+            // Home_
+            // 
+            this.Home_.BackgroundImage = global::Super_Admin_Rolly.Properties.Resources.HOME_anne;
+            this.Home_.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.Home_.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.Home_.Location = new System.Drawing.Point(0, 0);
+            this.Home_.Name = "Home_";
+            this.Home_.Size = new System.Drawing.Size(900, 532);
+            this.Home_.TabIndex = 11;
             // 
             // Admins_
             // 
@@ -756,28 +857,29 @@
             this.label7.TabIndex = 1;
             this.label7.Text = "BiIling";
             // 
-            // Instructor_
+            // Dashboard_
             // 
-            this.Instructor_.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.Instructor_.Controls.Add(this.label6);
-            this.Instructor_.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Instructor_.Location = new System.Drawing.Point(0, 0);
-            this.Instructor_.Name = "Instructor_";
-            this.Instructor_.Size = new System.Drawing.Size(900, 532);
-            this.Instructor_.TabIndex = 12;
+            this.Dashboard_.BackgroundImage = global::Super_Admin_Rolly.Properties.Resources.white_tip;
+            this.Dashboard_.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.Dashboard_.Controls.Add(this.label5);
+            this.Dashboard_.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.Dashboard_.Location = new System.Drawing.Point(0, 0);
+            this.Dashboard_.Name = "Dashboard_";
+            this.Dashboard_.Size = new System.Drawing.Size(900, 532);
+            this.Dashboard_.TabIndex = 9;
             // 
-            // label6
+            // label5
             // 
-            this.label6.AutoSize = true;
-            this.label6.BackColor = System.Drawing.Color.Transparent;
-            this.label6.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = System.Drawing.Color.White;
-            this.label6.Location = new System.Drawing.Point(320, 34);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(139, 31);
-            this.label6.TabIndex = 1;
-            this.label6.Text = "Instructor";
+            this.label5.AutoSize = true;
+            this.label5.BackColor = System.Drawing.Color.Transparent;
+            this.label5.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.White;
+            this.label5.Location = new System.Drawing.Point(336, 24);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(156, 31);
+            this.label5.TabIndex = 0;
+            this.label5.Text = "Dashboard";
             // 
             // Main_Dashboard
             // 
@@ -790,9 +892,6 @@
             this.Name = "Main_Dashboard";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Main_Dashboard";
-            this.Buttons.ResumeLayout(false);
-            this.Dashboard_.ResumeLayout(false);
-            this.Dashboard_.PerformLayout();
             this.Enrollment_.ResumeLayout(false);
             this.courses_.ResumeLayout(false);
             this.courses_.PerformLayout();
@@ -803,13 +902,18 @@
             this.side_panel.ResumeLayout(false);
             this.side_panel.PerformLayout();
             this.Main_Container.ResumeLayout(false);
+            this.Buttons.ResumeLayout(false);
             this.Contents.ResumeLayout(false);
+            this.Instructor_.ResumeLayout(false);
+            this.Instructor_.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.approved_INS)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pending_INS)).EndInit();
             this.Admins_.ResumeLayout(false);
             this.Admins_.PerformLayout();
             this.Billing_.ResumeLayout(false);
             this.Billing_.PerformLayout();
-            this.Instructor_.ResumeLayout(false);
-            this.Instructor_.PerformLayout();
+            this.Dashboard_.ResumeLayout(false);
+            this.Dashboard_.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -861,8 +965,14 @@
         private System.Windows.Forms.Panel Billing_;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Panel Instructor_;
-        private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Panel Admins_;
         private System.Windows.Forms.Label label11;
+        private System.Windows.Forms.Button drop_permanent;
+        private System.Windows.Forms.Label label26;
+        private System.Windows.Forms.DataGridView approved_INS;
+        private System.Windows.Forms.Button drop_pend;
+        private System.Windows.Forms.Button approve_pend;
+        private System.Windows.Forms.DataGridView pending_INS;
+        private System.Windows.Forms.Label label6;
     }
 }
