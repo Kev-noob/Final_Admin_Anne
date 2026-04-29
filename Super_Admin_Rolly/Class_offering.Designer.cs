@@ -87,7 +87,7 @@
             // 
             // CO_container
             // 
-            this.CO_container.BackColor = System.Drawing.Color.White;
+            this.CO_container.BackColor = System.Drawing.Color.Pink;
             this.CO_container.Controls.Add(this.CO_dropOffer);
             this.CO_container.Controls.Add(this.Select_course);
             this.CO_container.Controls.Add(this.CO_selectToDisplay);
@@ -95,7 +95,7 @@
             this.CO_container.Controls.Add(this.Available_offering);
             this.CO_container.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.CO_container.Font = new System.Drawing.Font("Noto Sans JP", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.CO_container.ForeColor = System.Drawing.Color.Maroon;
+            this.CO_container.ForeColor = System.Drawing.Color.Pink;
             this.CO_container.Location = new System.Drawing.Point(0, 223);
             this.CO_container.Name = "CO_container";
             this.CO_container.Size = new System.Drawing.Size(939, 458);
@@ -104,9 +104,9 @@
             // CO_dropOffer
             // 
             this.CO_dropOffer.BackColor = System.Drawing.Color.Transparent;
-            this.CO_dropOffer.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.CO_dropOffer.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.CO_dropOffer.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_dropOffer.ForeColor = System.Drawing.Color.Black;
+            this.CO_dropOffer.ForeColor = System.Drawing.Color.White;
             this.CO_dropOffer.Location = new System.Drawing.Point(589, 70);
             this.CO_dropOffer.Name = "CO_dropOffer";
             this.CO_dropOffer.Size = new System.Drawing.Size(98, 24);
@@ -118,8 +118,9 @@
             // Select_course
             // 
             this.Select_course.AutoSize = true;
+            this.Select_course.BackColor = System.Drawing.Color.Transparent;
             this.Select_course.Font = new System.Drawing.Font("Noto Sans JP Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.Select_course.ForeColor = System.Drawing.Color.Black;
+            this.Select_course.ForeColor = System.Drawing.Color.White;
             this.Select_course.Location = new System.Drawing.Point(37, 32);
             this.Select_course.Name = "Select_course";
             this.Select_course.Size = new System.Drawing.Size(119, 24);
@@ -129,9 +130,9 @@
             // CO_selectToDisplay
             // 
             this.CO_selectToDisplay.BackColor = System.Drawing.Color.Transparent;
-            this.CO_selectToDisplay.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.CO_selectToDisplay.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.CO_selectToDisplay.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_selectToDisplay.ForeColor = System.Drawing.Color.Black;
+            this.CO_selectToDisplay.ForeColor = System.Drawing.Color.White;
             this.CO_selectToDisplay.Location = new System.Drawing.Point(693, 70);
             this.CO_selectToDisplay.Name = "CO_selectToDisplay";
             this.CO_selectToDisplay.Size = new System.Drawing.Size(98, 24);
@@ -143,7 +144,7 @@
             // CO_selectCourse
             // 
             this.CO_selectCourse.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_selectCourse.ForeColor = System.Drawing.Color.Black;
+            this.CO_selectCourse.ForeColor = System.Drawing.Color.Pink;
             this.CO_selectCourse.FormattingEnabled = true;
             this.CO_selectCourse.Location = new System.Drawing.Point(162, 29);
             this.CO_selectCourse.Name = "CO_selectCourse";
@@ -154,7 +155,7 @@
             // 
             this.Available_offering.AllowUserToAddRows = false;
             this.Available_offering.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.Available_offering.BackgroundColor = System.Drawing.Color.WhiteSmoke;
+            this.Available_offering.BackgroundColor = System.Drawing.Color.LavenderBlush;
             this.Available_offering.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.Available_offering.ColumnHeadersHeight = 40;
             this.Available_offering.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
@@ -169,7 +170,7 @@
             // 
             // CO_sidePanel
             // 
-            this.CO_sidePanel.BackColor = System.Drawing.Color.White;
+            this.CO_sidePanel.BackColor = System.Drawing.Color.Pink;
             this.CO_sidePanel.Controls.Add(this.CO_Clear);
             this.CO_sidePanel.Controls.Add(this.CO_CreateOffering);
             this.CO_sidePanel.Controls.Add(this.Status);
@@ -207,7 +208,7 @@
             // CO_Clear
             // 
             this.CO_Clear.BackColor = System.Drawing.Color.Transparent;
-            this.CO_Clear.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
+            this.CO_Clear.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.CO_Clear.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.CO_Clear.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.CO_Clear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -223,8 +224,8 @@
             // 
             // CO_CreateOffering
             // 
-            this.CO_CreateOffering.BackColor = System.Drawing.Color.DimGray;
-            this.CO_CreateOffering.FlatAppearance.BorderColor = System.Drawing.Color.Gray;
+            this.CO_CreateOffering.BackColor = System.Drawing.Color.PaleVioletRed;
+            this.CO_CreateOffering.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.CO_CreateOffering.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DimGray;
             this.CO_CreateOffering.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DimGray;
             this.CO_CreateOffering.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -242,7 +243,7 @@
             // 
             this.Status.AutoSize = true;
             this.Status.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Status.ForeColor = System.Drawing.Color.Black;
+            this.Status.ForeColor = System.Drawing.Color.White;
             this.Status.Location = new System.Drawing.Point(701, 15);
             this.Status.Name = "Status";
             this.Status.Size = new System.Drawing.Size(53, 19);
@@ -252,10 +253,10 @@
             // CO_close
             // 
             this.CO_close.BackColor = System.Drawing.Color.Transparent;
-            this.CO_close.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.CO_close.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.CO_close.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.CO_close.Font = new System.Drawing.Font("Noto Sans JP Medium", 8.249999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.CO_close.ForeColor = System.Drawing.Color.Black;
+            this.CO_close.ForeColor = System.Drawing.Color.White;
             this.CO_close.Location = new System.Drawing.Point(705, 86);
             this.CO_close.Name = "CO_close";
             this.CO_close.Size = new System.Drawing.Size(230, 27);
@@ -267,10 +268,10 @@
             // CO_open
             // 
             this.CO_open.BackColor = System.Drawing.Color.Transparent;
-            this.CO_open.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.CO_open.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.CO_open.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.CO_open.Font = new System.Drawing.Font("Noto Sans JP Medium", 8.249999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.CO_open.ForeColor = System.Drawing.Color.Black;
+            this.CO_open.ForeColor = System.Drawing.Color.White;
             this.CO_open.Location = new System.Drawing.Point(704, 37);
             this.CO_open.Name = "CO_open";
             this.CO_open.Size = new System.Drawing.Size(230, 27);
@@ -283,7 +284,7 @@
             // 
             this.School_Year.AutoSize = true;
             this.School_Year.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.School_Year.ForeColor = System.Drawing.Color.Black;
+            this.School_Year.ForeColor = System.Drawing.Color.White;
             this.School_Year.Location = new System.Drawing.Point(525, 117);
             this.School_Year.Name = "School_Year";
             this.School_Year.Size = new System.Drawing.Size(79, 19);
@@ -293,7 +294,7 @@
             // CO_schoolYear
             // 
             this.CO_schoolYear.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_schoolYear.ForeColor = System.Drawing.Color.Black;
+            this.CO_schoolYear.ForeColor = System.Drawing.Color.Pink;
             this.CO_schoolYear.Location = new System.Drawing.Point(530, 139);
             this.CO_schoolYear.Name = "CO_schoolYear";
             this.CO_schoolYear.Size = new System.Drawing.Size(160, 26);
@@ -303,7 +304,7 @@
             // 
             this.maximum_student.AutoSize = true;
             this.maximum_student.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.maximum_student.ForeColor = System.Drawing.Color.Black;
+            this.maximum_student.ForeColor = System.Drawing.Color.White;
             this.maximum_student.Location = new System.Drawing.Point(525, 69);
             this.maximum_student.Name = "maximum_student";
             this.maximum_student.Size = new System.Drawing.Size(140, 19);
@@ -313,7 +314,7 @@
             // CO_maxStudent
             // 
             this.CO_maxStudent.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_maxStudent.ForeColor = System.Drawing.Color.Black;
+            this.CO_maxStudent.ForeColor = System.Drawing.Color.Pink;
             this.CO_maxStudent.Location = new System.Drawing.Point(530, 88);
             this.CO_maxStudent.Name = "CO_maxStudent";
             this.CO_maxStudent.Size = new System.Drawing.Size(160, 26);
@@ -323,7 +324,7 @@
             // 
             this.Time_end.AutoSize = true;
             this.Time_end.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Time_end.ForeColor = System.Drawing.Color.Black;
+            this.Time_end.ForeColor = System.Drawing.Color.White;
             this.Time_end.Location = new System.Drawing.Point(612, 18);
             this.Time_end.Name = "Time_end";
             this.Time_end.Size = new System.Drawing.Size(71, 19);
@@ -334,7 +335,7 @@
             // 
             this.Time_start.AutoSize = true;
             this.Time_start.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Time_start.ForeColor = System.Drawing.Color.Black;
+            this.Time_start.ForeColor = System.Drawing.Color.White;
             this.Time_start.Location = new System.Drawing.Point(526, 16);
             this.Time_start.Name = "Time_start";
             this.Time_start.Size = new System.Drawing.Size(79, 19);
@@ -379,7 +380,7 @@
             // 
             this.Days.AutoSize = true;
             this.Days.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Days.ForeColor = System.Drawing.Color.Black;
+            this.Days.ForeColor = System.Drawing.Color.White;
             this.Days.Location = new System.Drawing.Point(260, 115);
             this.Days.Name = "Days";
             this.Days.Size = new System.Drawing.Size(41, 19);
@@ -389,7 +390,7 @@
             // CO_days
             // 
             this.CO_days.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_days.ForeColor = System.Drawing.Color.Black;
+            this.CO_days.ForeColor = System.Drawing.Color.Pink;
             this.CO_days.FormattingEnabled = true;
             this.CO_days.Items.AddRange(new object[] {
             "MWF ",
@@ -404,7 +405,7 @@
             // 
             this.Room.AutoSize = true;
             this.Room.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Room.ForeColor = System.Drawing.Color.Black;
+            this.Room.ForeColor = System.Drawing.Color.White;
             this.Room.Location = new System.Drawing.Point(261, 67);
             this.Room.Name = "Room";
             this.Room.Size = new System.Drawing.Size(47, 19);
@@ -414,7 +415,7 @@
             // CO_room
             // 
             this.CO_room.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_room.ForeColor = System.Drawing.Color.Black;
+            this.CO_room.ForeColor = System.Drawing.Color.Pink;
             this.CO_room.Location = new System.Drawing.Point(265, 86);
             this.CO_room.Name = "CO_room";
             this.CO_room.Size = new System.Drawing.Size(242, 26);
@@ -424,7 +425,7 @@
             // 
             this.Semester.AutoSize = true;
             this.Semester.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Semester.ForeColor = System.Drawing.Color.Black;
+            this.Semester.ForeColor = System.Drawing.Color.White;
             this.Semester.Location = new System.Drawing.Point(389, 15);
             this.Semester.Name = "Semester";
             this.Semester.Size = new System.Drawing.Size(73, 19);
@@ -434,7 +435,7 @@
             // CO_semester
             // 
             this.CO_semester.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_semester.ForeColor = System.Drawing.Color.Black;
+            this.CO_semester.ForeColor = System.Drawing.Color.Pink;
             this.CO_semester.FormattingEnabled = true;
             this.CO_semester.Items.AddRange(new object[] {
             "1",
@@ -448,7 +449,7 @@
             // 
             this.Year_Level.AutoSize = true;
             this.Year_Level.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Year_Level.ForeColor = System.Drawing.Color.Black;
+            this.Year_Level.ForeColor = System.Drawing.Color.White;
             this.Year_Level.Location = new System.Drawing.Point(261, 15);
             this.Year_Level.Name = "Year_Level";
             this.Year_Level.Size = new System.Drawing.Size(78, 19);
@@ -458,7 +459,7 @@
             // CO_yearLv
             // 
             this.CO_yearLv.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_yearLv.ForeColor = System.Drawing.Color.Black;
+            this.CO_yearLv.ForeColor = System.Drawing.Color.Pink;
             this.CO_yearLv.FormattingEnabled = true;
             this.CO_yearLv.Items.AddRange(new object[] {
             "1",
@@ -474,7 +475,7 @@
             // 
             this.instructor.AutoSize = true;
             this.instructor.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.instructor.ForeColor = System.Drawing.Color.Black;
+            this.instructor.ForeColor = System.Drawing.Color.White;
             this.instructor.Location = new System.Drawing.Point(5, 114);
             this.instructor.Name = "instructor";
             this.instructor.Size = new System.Drawing.Size(78, 19);
@@ -484,7 +485,7 @@
             // CO_instructor
             // 
             this.CO_instructor.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_instructor.ForeColor = System.Drawing.Color.Black;
+            this.CO_instructor.ForeColor = System.Drawing.Color.Pink;
             this.CO_instructor.FormattingEnabled = true;
             this.CO_instructor.Location = new System.Drawing.Point(9, 136);
             this.CO_instructor.Name = "CO_instructor";
@@ -495,7 +496,7 @@
             // 
             this.Subject.AutoSize = true;
             this.Subject.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Subject.ForeColor = System.Drawing.Color.Black;
+            this.Subject.ForeColor = System.Drawing.Color.White;
             this.Subject.Location = new System.Drawing.Point(5, 64);
             this.Subject.Name = "Subject";
             this.Subject.Size = new System.Drawing.Size(60, 19);
@@ -505,7 +506,7 @@
             // CO_subject
             // 
             this.CO_subject.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_subject.ForeColor = System.Drawing.Color.Black;
+            this.CO_subject.ForeColor = System.Drawing.Color.Pink;
             this.CO_subject.FormattingEnabled = true;
             this.CO_subject.Location = new System.Drawing.Point(9, 86);
             this.CO_subject.Name = "CO_subject";
@@ -516,7 +517,7 @@
             // 
             this.course.AutoSize = true;
             this.course.Font = new System.Drawing.Font("Noto Sans JP Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.course.ForeColor = System.Drawing.Color.Black;
+            this.course.ForeColor = System.Drawing.Color.White;
             this.course.Location = new System.Drawing.Point(7, 14);
             this.course.Name = "course";
             this.course.Size = new System.Drawing.Size(56, 19);
@@ -526,7 +527,7 @@
             // CO_course
             // 
             this.CO_course.Font = new System.Drawing.Font("Noto Sans JP Medium", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CO_course.ForeColor = System.Drawing.Color.Black;
+            this.CO_course.ForeColor = System.Drawing.Color.Pink;
             this.CO_course.FormattingEnabled = true;
             this.CO_course.Location = new System.Drawing.Point(10, 36);
             this.CO_course.Name = "CO_course";
@@ -545,6 +546,7 @@
             // CO_topPanel
             // 
             this.CO_topPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.CO_topPanel.BackgroundImage = global::Super_Admin_Rolly.Properties.Resources.top_bar;
             this.CO_topPanel.Controls.Add(this.classOffering);
             this.CO_topPanel.Dock = System.Windows.Forms.DockStyle.Top;
             this.CO_topPanel.Location = new System.Drawing.Point(0, 0);
@@ -555,9 +557,10 @@
             // classOffering
             // 
             this.classOffering.AutoSize = true;
+            this.classOffering.BackColor = System.Drawing.Color.Transparent;
             this.classOffering.Font = new System.Drawing.Font("Noto Sans JP", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
             this.classOffering.ForeColor = System.Drawing.Color.White;
-            this.classOffering.Location = new System.Drawing.Point(349, 6);
+            this.classOffering.Location = new System.Drawing.Point(378, 9);
             this.classOffering.Name = "classOffering";
             this.classOffering.Size = new System.Drawing.Size(177, 35);
             this.classOffering.TabIndex = 0;

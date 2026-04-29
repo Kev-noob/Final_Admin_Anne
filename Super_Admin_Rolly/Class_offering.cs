@@ -182,7 +182,7 @@ namespace Super_Admin_Rolly
             CO_close.BackColor = Color.FromArgb(224, 90, 90);
             CO_close.ForeColor = Color.White;
             CO_open.BackColor = Color.White;
-            CO_open.ForeColor = Color.Maroon;
+            CO_open.ForeColor = Color.DimGray;
         }
 
         private void CO_Clear_Click(object sender, EventArgs e)
